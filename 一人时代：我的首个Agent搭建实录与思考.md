@@ -3,14 +3,32 @@
 #
 先把具体的步骤边干边记录
 1.使用的工具：coze，国内网址：https://www.coze.cn/
+2.开始创建Agent，输入prompt
+
+<table>
+  <tr>
+    <td style="text-align: center;"><img src="https://github.com/user-attachments/assets/bbef679c-0c88-4ecd-9736-61fbef31c608" alt="图片1描述" /></td>
+    <td style="text-align: center;"><img src="https://github.com/user-attachments/assets/0372672b-e6d1-450a-8709-410571c3e123" alt="图片2描述" /></td>
+  </tr>
+  <tr>
+    <td style="text-align: center;">图1：coze首页</td>
+    <td style="text-align: center;">图2：Agent创建页面</td>
+  </tr>
+</table>
 
 
+3.选择插件
+> 工作流是：先搜集世界信息->再分类概述->自动推送。最重要的是信息来源，我需要给出信息源链接，然后选择一个链接读取的插件（coze自带的）
+- 信息源整理：
+  - > 超顶信息源整理：https://youtu.be/rzZxufsHT50?si=qjC0A6CQtm38yKjO
+  - > 全球TOP100消费级生成式AI应用榜单（来自a16z--一家以人工智能和新兴技术领域的重大影响力而闻名的美国私人风投） ：https://www.bookai.top/docs/Gen-AI-TOP-100 ； https://a16z.com/100-gen-ai-apps-5/
+- 插入链接读取的插件，用来读取信息源链接中的标题和内容
 
-
-
-
-
-
+4.遇到的问题
+- 很多信息源的链接都是首页，是一种聚合页面：agent直接读取的话，只能读取到标题，它无法智能地“点击”每一个链接去获取具体的文章内容
+- 针对海外的信息源，coze自带的链接读取插件无法使用
+- 针对微信公众号，也无法读取其链接
+- 这是两个最优质的信息源，因此我们还是需要花费一些时间来解决，否则其他劣质信息源，读了没什么用
 
 
 
